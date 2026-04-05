@@ -1,0 +1,9 @@
+{
+  "server_url": "http://localhost:8000",
+  "host_ui_url": "http://localhost:4173",
+  "agent_token": null,
+  "invite_code": "REPLACE_WITH_INVITE_CODE",
+  "agent_name": "JOPA-Agent",
+  "poll_interval": 5,
+  "auto_start": false
+}
